@@ -35,6 +35,8 @@ Trái lại, **Hệ thống Multi-Agent**, được vận hành bởi LangGraph,
 ## 5. LangSmith Trace
 - **Link truy vết hệ thống trên LangSmith**: [Multi-Agent Research Lab Trace](https://smith.langchain.com/o/fbc2fbbd-5a2e-49ae-bd98-2b7b03951eed/projects/p/228efcf5-a6f0-4fec-85ae-41eab3cf830a)
 *(Toàn bộ quá trình supervisor -> researcher -> analyst -> writer chạy ngầm tự động trong ~44 giây đã được ghi nhận chi tiết, bao gồm cả số token (1.3K) và chi phí $0.0003)*
+<img width="1915" height="967" alt="langgraph" src="https://github.com/user-attachments/assets/c38dc9ba-2cbb-49b6-bdce-e4619e8d36fb" />
+
 
 ## 6. Các Trạng Thái Lỗi (Failure Modes) & Cách Khắc Phục
 Trong quá trình vận hành hệ thống Multi-Agent, chúng tôi đã dự trù và khắc phục một số lỗi điển hình (Failure Modes) như sau:
