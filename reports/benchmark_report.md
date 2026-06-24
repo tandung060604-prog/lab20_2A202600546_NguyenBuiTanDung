@@ -33,9 +33,8 @@ Trái lại, **Hệ thống Multi-Agent**, được vận hành bởi LangGraph,
 - **Nhận định**: Đối với các nhiệm vụ phức tạp đòi hỏi độ chính xác cao, khả năng suy luận và thu thập dữ liệu bên ngoài, kiến trúc Multi-Agent tỏ ra vượt trội hoàn toàn và hoàn toàn xứng đáng với khoảng thời gian cũng như chi phí bỏ thêm.
 
 ## 5. LangSmith Trace
-*(Yêu cầu nộp kèm ảnh hoặc link truy vết)*
-- **Ảnh chụp màn hình (Screenshot)**: *(Vui lòng đính kèm bức ảnh chụp màn hình LangSmith lúc nãy của bạn vào thư mục repo hoặc chèn hình vào đây)*
-- **Link chia sẻ**: *(Vào giao diện LangSmith -> Bấm nút Share ở góc phải trên cùng của Trace -> Dán link vào đây)*
+- **Link truy vết hệ thống trên LangSmith**: [Multi-Agent Research Lab Trace](https://smith.langchain.com/o/fbc2fbbd-5a2e-49ae-bd98-2b7b03951eed/projects/p/228efcf5-a6f0-4fec-85ae-41eab3cf830a)
+*(Toàn bộ quá trình supervisor -> researcher -> analyst -> writer chạy ngầm tự động trong ~44 giây đã được ghi nhận chi tiết, bao gồm cả số token (1.3K) và chi phí $0.0003)*
 
 ## 6. Các Trạng Thái Lỗi (Failure Modes) & Cách Khắc Phục
 Trong quá trình vận hành hệ thống Multi-Agent, chúng tôi đã dự trù và khắc phục một số lỗi điển hình (Failure Modes) như sau:
